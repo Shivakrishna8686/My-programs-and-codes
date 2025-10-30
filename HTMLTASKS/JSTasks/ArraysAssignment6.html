@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <script>
+            let students = ['Ravi','Sita','Manoj','Ratan'];
+            students.push('Lakshmi','Praveen');
+            console.log(`Students List after push: ${students}`);
+            students.unshift('Asha','Vijay');
+            console.log(`Students List after unshift: ${students}`);
+            students.splice(3,0,'Rajesh');
+            console.log(`Students List after splice insert: ${students}`);
+            students.pop();
+            console.log(`Students List after pop: ${students}`);
+            students.shift();
+            console.log(`Students List after pop and shift: ${students}`);
+            students.splice(3,2);
+            console.log(`Students List after splice delete: ${students}`);
+            let extractedStudents = students.slice(0,3);
+            console.log(`Extracted Students List: ${extractedStudents}`);
+            let newStudents = ['Harika','Teja'];
+            let finalStudents = students.concat(newStudents);
+            console.log(`Final Students List after concat: ${finalStudents}`);
+            let res1 = finalStudents.indexOf('Ratan');
+            let res2 = finalStudents.includes('Asha');
+            console.log(`Index of Ratan: ${res1}`);
+            console.log(`Is Asha present: ${res2}`);
+            let joinedNames = finalStudents.join(', ');
+            console.log(`Final Students List: ${joinedNames}`);
+        </script>    
+    </head>
+    <body>
+        
+    </body>
+</html>

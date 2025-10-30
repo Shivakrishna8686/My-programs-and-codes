@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Vegetables page</title>
+        <style>
+            .container{
+                border: 3px;
+                display: grid;
+                grid-template-columns: 200px 1fr 1fr;
+                grid-template-rows: auto 500px auto;
+                grid-template-areas: 
+                "header header header"
+                "left main main"
+                "footer footer footer";
+            }
+            .header{
+                grid-area: header;
+                text-align: center;
+                margin: 10px;
+                padding: 10px;
+                border: 3px solid chartreuse;
+                justify-content: center;
+                background-color: gray;
+                color: chartreuse;
+            }
+            .left{
+                grid-area: left;
+                padding: 10px;
+                margin: 10px;
+                border: 2px solid;
+                border-radius: 25px;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+                color: chartreuse;
+                background-color:gainsboro;
+                overflow: scroll;
+            }
+            .main{
+                grid-area: main;
+                padding: 10px;
+                margin: 10px;
+                border: 2px solid;
+                border-radius: 25px;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+                color: chartreuse;
+                background-color:burlywood;
+                overflow: scroll;
+            }
+            main{
+                padding: 10px;
+                margin: 10px;
+                border: 2px;
+                border-radius: 25px;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+                color: chartreuse;
+                background-color:burlywood;
+            }
+            header{
+                width: 1250px;
+                height: auto;
+                line-height: 10px;
+                border: 2px solid;
+                border-radius: 50px;
+                margin: 10px;
+                text-align: center;
+                color:chartreuse ;
+                background-color: gray;
+            }
+            .box{
+                width: 250px;
+                height: 250x;
+                border: 2px solid;
+                margin: 10px;
+                text-align: center;
+                cursor: pointer;
+                transition: 0.5s ease;
+                background-color: aliceblue;
+                font-family: cursive;
+                font-style: italic;
+            }
+            .box:hover{
+                transform: scale(1.1);
+                background-color: antiquewhite;
+                box-shadow: 15px 15px 15px grey;
+            }
+            button{
+                color: aliceblue;
+                background-color: gray;
+                border-radius: 25px;
+                transition: 0.2s ease;
+            }
+            button:hover{
+                transform: scale(1.1);
+                cursor: pointer;
+                color: yellow;
+                box-shadow: 5px 5px 5px grey;
+            }
+            .footer{
+                grid-area: footer;
+                text-align: center;
+                margin: 10px;
+                padding-left: 10px;
+                padding-right: 10px;
+                border: 3px solid black;
+                background-color: gray;
+                font-style: italic;
+                color: aqua;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <div style="float: inline-start;">LOGO</div>
+                <div style="text-align: center;font-size: 26px;">
+                    Vegetable Market<br>
+                    <nav style="font-size: smaller;">
+                        <a href="#">Home</a>&emsp;<a href="#">Products</a>&emsp;<a href="#">Contact US</a>
+                    </nav>
+                </div>
+                <div style="float: inline-end;"><input type="search" name="search" placeholder="Search"></div>
+            </div>
+            <div class="left">
+                <img src="Green-Avocados-PNG.png" width="75px" height="75px">
+                <img src="Cabagge.png" width="75px" height="75px">
+                <img src="Carrots.png" width="75px" height="75px">
+                <img src="Garlic.png" width="75px" height="75px">
+                <img src="Green-Beans-Peas.png" width="75px" height="75px">
+                <img src="Lady-Finger.png" width="75px" height="75px">
+            </div>
+            <div class="main">
+                <header>
+                    <h1>Fresh Vegetable Market</h1>
+                    <p>Your one stop shop for all fresh and organic produce!</p>
+                </header>
+                <main>
+                    <article class="box"><img src="Green-Avocados-PNG.png" width="150px" height="150px"><p style="color:black">Avacado<br>Price:₹80/pc<br><button>Add To Cart</button></p></article>
+                    <article class="box"><img src="Cabagge.png" width="150px" height="150px"><p style="color:black">Cabbage<br>Price:₹160/pc<br><button>Add To Cart</button></p></article>
+                    <article class="box"><img src="Carrots.png" width="150px" height="150px"><p style="color:black">Carrots<br>Price:₹50/kg<br><button>Add To Cart</button></p></article>
+                    <article class="box"><img src="Brinjal.png" width="150px" height="150px"><p style="color:black">Brinjal<br>Price:₹59/kg<br><button>Add To Cart</button></p></article>
+                    <article class="box"><img src="Garlic.png" width="150px" height="150px"><p style="color:black">Garlic<br>Price:₹160/kg<br><button>Add To Cart</button></p></article>
+                    <article class="box"><img src="Green-Beans-Peas.png" width="150px" height="150px"><p style="color:black">Green Peas<br>Price:₹132/kg<br><button>Add To Cart</button></p></article>
+                    <article class="box"><img src="Lady-Finger.png" width="150px" height="150px"><p style="color:black">Ladies Finger<br>Price:₹48/kg<br><button>Add To Cart</button></p></article>
+                    <article class="box"><img src="Red-Onion.png" width="150px" height="150px"><p style="color:black">Onion<br>Price:₹39/kg<br><button>Add To Cart</button></p></article>
+                    <article class="box"><img src="Radish.png" width="150px" height="150px"><p style="color:black">Radish<br>Price:₹140/kg<br><button>Add To Cart</button></p></article>
+                    <article class="box"><img src="Tomato.png" width="150px" height="150px"><p style="color:black">Tomato<br>Price:₹30/kg<br><button>Add To Cart</button></p></article>
+                </main>
+            </div>
+            <div class="footer">
+                <h4>
+                    Project by Shiva Krishna<br>
+                    &copy;Mr. Shiva Krishna. Allrights Reserved
+                </h4>
+            </div>
+        </div>
+    </body>
+</html>

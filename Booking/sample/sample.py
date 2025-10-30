@@ -1,0 +1,5 @@
+f = open(r'F:\Python Programs\Booking\demo2.txt','w')
+f.write('Hi')
+f.write('\nHello')
+f.write('\nWelcome to python')
+f.close()

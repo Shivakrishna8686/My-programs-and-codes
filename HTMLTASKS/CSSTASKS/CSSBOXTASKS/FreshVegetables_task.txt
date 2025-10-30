@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Vegetables List</title>
+        <style>
+            .container{
+                padding: 10px;
+                margin: 10px;
+                border: 2px solid;
+                border-radius: 25px;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+                color: chartreuse;
+                background-color:burlywood;
+            }
+            .box{
+                width: 250px;
+                height: 250px;
+                border: 2px solid;
+                margin: 10px;
+                text-align: center;
+                cursor: pointer;
+                transition: 0.2s;
+                background-color: aliceblue;
+                font-family: cursive;
+                font-style: italic;
+            }
+            .box:hover{
+                transform: scale(1.2);
+                background-color: antiquewhite;
+            }
+            header{
+                width: auto;
+                height: auto;
+                line-height: 10px;
+                border: 2px solid;
+                border-radius: 50px;
+                margin: 10px;
+                text-align: center;
+                color:chartreuse ;
+                background-color: gray;
+            }
+            button{
+                color: aliceblue;
+                background-color: gray;
+                border-radius: 25px;
+            }
+            button:hover{
+                cursor: pointer;
+                color: yellow;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Fresh Vegetable Market</h1>
+            <p>Your one stop shop for all fresh and organic produce!</p>
+        </header>
+        <main class="container">
+            <article class="box"><img src="Green-Avocados-PNG.png" width="150px" height="150px"><p style="color:black">Avacado<br>Price:₹80/pc<br><button>Add To Cart</button></p></article>
+            <article class="box"><img src="Cabagge.png" width="150px" height="150px"><p style="color:black">Cabbage<br>Price:₹160/pc<br><button>Add To Cart</button></p></article>
+            <article class="box"><img src="Carrots.png" width="150px" height="150px"><p style="color:black">Carrots<br>Price:₹50/kg<br><button>Add To Cart</button></p></article>
+            <article class="box"><img src="Brinjal.png" width="150px" height="150px"><p style="color:black">Brinjal<br>Price:₹59/kg<br><button>Add To Cart</button></p></article>
+            <article class="box"><img src="Garlic.png" width="150px" height="150px"><p style="color:black">Garlic<br>Price:₹160/kg<br><button>Add To Cart</button></p></article>
+            <article class="box"><img src="Green-Beans-Peas.png" width="150px" height="150px"><p style="color:black">Green Peas<br>Price:₹132/kg<br><button>Add To Cart</button></p></article>
+            <article class="box"><img src="Lady-Finger.png" width="150px" height="150px"><p style="color:black">Ladies Finger<br>Price:₹48/kg<br><button>Add To Cart</button></p></article>
+            <article class="box"><img src="Red-Onion.png" width="150px" height="150px"><p style="color:black">Onion<br>Price:₹39/kg<br><button>Add To Cart</button></p></article>
+            <article class="box"><img src="Radish.png" width="150px" height="150px"><p style="color:black">Radish<br>Price:₹140/kg<br><button>Add To Cart</button></p></article>
+            <article class="box"><img src="Tomato.png" width="150px" height="150px"><p style="color:black">Tomato<br>Price:₹30/kg<br><button>Add To Cart</button></p></article>
+        </main>
+    </body>
+</html>
